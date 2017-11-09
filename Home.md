@@ -1,9 +1,9 @@
 **What is version control?**
 Version control is a system that keeps the record of changes to the file or files over the time. So that changes can be seen or undone if something goes wrong.
 
-What is Check in?
+# What is Check in?
 Adding files to shared repository
-What is Check out?
+# What is Check out?
 Copying files from shared repository to local machine
 --------------------------------
 **What is Continuous Integration?**
