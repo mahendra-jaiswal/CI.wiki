@@ -6,5 +6,5 @@ Adding files to shared repository
 ### What is Check out? 
 Copying files from shared repository to local machine
 
-### What is Continuous Integration?**
+### What is Continuous Integration?
 Continuous Integration is a development practice that involves adding development code to shared repository (called check-in) several times a day and then executing set of tests for each check-in to make sure that nothing is breaking due to the latest check-in.
